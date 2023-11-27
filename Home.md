@@ -4,3 +4,4 @@ Welcome to the 7376221CS110 wiki!
 ![image](https://github.com/Akashvarma2511/7376221CS110/assets/130960709/4143ab3e-8119-4864-9e30-ca0eeb70ec78)
 ![image](https://github.com/Akashvarma2511/7376221CS110/assets/130960709/77bbd16a-2171-48a8-9296-c3a30955bad8)
 ![image](https://github.com/Akashvarma2511/7376221CS110/assets/130960709/bfbe7ce3-9095-4533-91cb-54e999802acd)
+![Screenshot 2023-11-27 093455](https://github.com/Akashvarma2511/7376221CS110/assets/130960709/83f5f037-94da-407f-99b8-986163572d60)
